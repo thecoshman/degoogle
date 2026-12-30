@@ -2,6 +2,8 @@
 
 Back when first introduced in 2006, GMail was a revolution amongst free email providers thanks to it having 1GB of storage, putting other services which provided 50MB-100MB way back behind. 
 
+Before moving your mail, check who owns the service you plan to use. [Altworthy’s Gmail comparison](https://altworthy.com/alternatives/gmail) lets you filter by free plan or self-hosting and follow dated sources for each provider.
+
 ## Paid Hosted Mail Services
 
 As the general principle goes, if you aren't paying for the product, _you_ are the product. Buy paying for mail, you are buying a bit of privacy, hopefully. 
